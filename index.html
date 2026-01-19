@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>3D Living Room Design App</title>
+
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+      }
+
+      canvas {
+        display: block;
+      }
+
+      /* ===== UI PANEL ===== */
+      #ui {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      #ui button {
+        display: block;
+        width: 100px;
+        margin-bottom: 6px;
+        padding: 6px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="ui">
+      <select id="furnitureType">
+        <option value="sofa">Sofa</option>
+        <option value="table">Table</option>
+        <option value="chair">Chair</option>
+      </select>
+
+      <input type="color" id="colorPicker" />
+
+      <button id="addBtn">Add</button>
+      <button id="deleteBtn">Delete</button>
+      <button id="replaceBtn">Replace</button>
+      <button id="resetBtn">Reset</button>
+      <button id="saveBtn">Save</button>
+      <button id="loadBtn">Load</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+
+    <style>
+      #ui {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        background: rgba(255,255,255,0.9);
+        padding: 10px;
+        border-radius: 8px;
+        font-family: sans-serif;
+        z-index: 10;
+      }
+      #ui button, #ui select, #ui input {
+        display: block;
+        margin: 5px 0;
+        width: 120px;
+      }
+    </style>
+  </body>
+
+</html>
